@@ -256,15 +256,24 @@
 
           <div class="contact-form-container">
             <h2>Send Us a Message</h2>
+            <!-- Formspree: sign up at formspree.io and replace YOUR_FORM_ID below -->
             <form
               class="contact-form"
-              onsubmit="
-                event.preventDefault();
-                alert(
-                  'Thank you for your message! We will get back to you soon.',
-                );
-              "
+              method="POST"
+              action="https://formspree.io/f/YOUR_FORM_ID"
             >
+              <input
+                type="hidden"
+                name="_subject"
+                value="New message from RetireThailand.com"
+              />
+              <input
+                type="text"
+                name="_gotcha"
+                style="display: none"
+                tabindex="-1"
+                autocomplete="off"
+              />
               <div class="form-group">
                 <label for="name">Full Name</label>
                 <input
@@ -357,7 +366,8 @@
           </div>
           <div class="social-links" style="color: #ffffff">
             <a
-              href="https://facebook.com"
+              href="#"
+              rel="nofollow"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
@@ -375,7 +385,8 @@
               </svg>
             </a>
             <a
-              href="https://twitter.com"
+              href="#"
+              rel="nofollow"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Twitter/X"
@@ -393,7 +404,8 @@
               </svg>
             </a>
             <a
-              href="https://youtube.com"
+              href="#"
+              rel="nofollow"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="YouTube"
