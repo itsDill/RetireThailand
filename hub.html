@@ -17,6 +17,10 @@
     </script>
 
     <meta charset="UTF-8" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="X-Frame-Options" content="DENY" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' *.googletagmanager.com www.googletagmanager.com; img-src 'self' *.unsplash.com images.unsplash.com *.gstatic.com *.googleapis.com data:; font-src 'self' fonts.googleapis.com fonts.gstatic.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com;" />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0, viewport-fit=cover"
@@ -359,31 +363,6 @@
             </a>
 
             <!-- Visa Checklist -->
-            <a href="visa.html" class="category-card">
-              <div
-                class="category-image"
-                style="
-                  background-image: url(&quot;https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80&quot;);
-                "
-              ></div>
-              <div class="category-content">
-                <span class="category-tag">📋 Essential</span>
-                <h3>Visa & Documentation</h3>
-                <p>
-                  Complete visa guide with interactive checklists. Retirement
-                  visa (O-A), extensions, 90-day reporting, and document
-                  requirements.
-                </p>
-                <ul class="category-highlights">
-                  <li>Interactive checklist</li>
-                  <li>Document templates</li>
-                  <li>Embassy contacts</li>
-                  <li>Extension process</li>
-                </ul>
-                <span class="category-cta">View Visa Guide →</span>
-              </div>
-            </a>
-
             <!-- Healthcare Guide -->
             <a href="guides/healthcare-thailand.html" class="category-card">
               <div
@@ -487,10 +466,6 @@
             <a href="guides/expat-community.html" class="quicklink">
               <span class="quicklink-icon">👥</span>
               <span>Expat Forums</span>
-            </a>
-            <a href="visa.html" class="quicklink">
-              <span class="quicklink-icon">📋</span>
-              <span>Visa Checklist</span>
             </a>
             <a href="locations.html" class="quicklink">
               <span class="quicklink-icon">📍</span>
@@ -733,7 +708,6 @@
             <li>
               <a href="locations.html" style="color: #d0d8e0">All Locations</a>
             </li>
-            <li><a href="visa.html" style="color: #d0d8e0">Visa Options</a></li>
             <li>
               <a href="hub.html" style="color: #d0d8e0">Guides &amp; Tools</a>
             </li>
