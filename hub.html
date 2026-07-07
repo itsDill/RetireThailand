@@ -1,21 +1,6 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-MQD603YK7V"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-      gtag("config", "G-MQD603YK7V");
-    </script>
-
     <meta charset="UTF-8" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta http-equiv="X-Content-Type-Options" content="nosniff" />
@@ -191,11 +176,7 @@
         "publisher": { "@type": "Organization", "name": "Retiring in Thailand" }
       }
     </script>
-    <script
-      async
-      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2456627863532019"
-      crossorigin="anonymous"
-    ></script>
+    <script defer src="consent-manager.js"></script>
   </head>
   <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -608,13 +589,27 @@
         </p>
         <form
           class="newsletter-form"
-          onsubmit="
-            event.preventDefault();
-            alert('Thanks for subscribing!');
-          "
+          onsubmit="return handleHubNewsletterSubmit(event);"
         >
-          <input type="email" placeholder="Enter your email address" required />
+          <input
+            type="email"
+            id="hub-newsletter-email"
+            placeholder="Enter your email address"
+            required
+          />
+          <label
+            style="display: block; margin-top: 0.75rem; font-size: 0.92rem"
+          >
+            <input type="checkbox" id="hub-newsletter-consent" required /> I
+            agree to receive newsletter emails and understand I can unsubscribe
+            at any time.
+          </label>
           <button type="submit">Download Free Guide</button>
+          <p
+            id="hub-newsletter-feedback"
+            style="margin-top: 0.75rem; font-size: 0.95rem"
+            aria-live="polite"
+          ></p>
         </form>
       </section>
     </main>
@@ -784,6 +779,34 @@
         const isExpanded = nav.classList.toggle("active");
         btn.setAttribute("aria-expanded", isExpanded);
         btn.innerHTML = isExpanded ? "✕" : "☰";
+      }
+
+      function handleHubNewsletterSubmit(event) {
+        event.preventDefault();
+
+        const form = event.target;
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return false;
+        }
+
+        const email = document
+          .getElementById("hub-newsletter-email")
+          .value.trim();
+        const feedback = document.getElementById("hub-newsletter-feedback");
+        const subject = encodeURIComponent("Newsletter Signup Request");
+        const body = encodeURIComponent(
+          "Please subscribe this email to the Retiring in Thailand newsletter:\n" +
+            email,
+        );
+
+        feedback.textContent = "Opening your email app...";
+        window.location.href =
+          "mailto:support@retiringinthailand.com?subject=" +
+          subject +
+          "&body=" +
+          body;
+        return false;
       }
     </script>
   </body>

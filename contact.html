@@ -1,21 +1,6 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-MQD603YK7V"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-
-      gtag("config", "G-MQD603YK7V");
-    </script>
-
     <meta charset="UTF-8" />
     <meta
       name="viewport"
@@ -183,11 +168,7 @@
     </style>
 
     <link rel="stylesheet" href="styles.css" />
-    <script
-      async
-      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2456627863532019"
-      crossorigin="anonymous"
-    ></script>
+    <script defer src="consent-manager.js"></script>
   </head>
   <body>
     <!-- Skip to main content link for accessibility -->
@@ -263,11 +244,10 @@
 
           <div class="contact-form-container">
             <h2>Send Us a Message</h2>
-            <!-- Formspree: sign up at formspree.io and replace YOUR_FORM_ID below -->
             <form
+              id="contact-form"
               class="contact-form"
-              method="POST"
-              action="https://formspree.io/f/YOUR_FORM_ID"
+              onsubmit="return handleContactSubmit(event);"
             >
               <input
                 type="hidden"
@@ -322,7 +302,23 @@
                   placeholder="Tell us how we can help..."
                 ></textarea>
               </div>
+              <div class="form-group">
+                <label>
+                  <input type="checkbox" id="contact-consent" required /> I
+                  consent to the processing of my personal data in line with the
+                  <a href="privacy.html">Privacy Policy</a> and
+                  <a href="terms.html">Terms of Service</a>.
+                </label>
+              </div>
+              <p style="font-size: 0.92rem; color: #5c6975">
+                Submitting opens your email app with your message pre-filled.
+              </p>
               <button type="submit" class="btn">Send Message</button>
+              <p
+                id="contact-feedback"
+                style="margin-top: 0.75rem; font-size: 0.95rem; color: #2d5a87"
+                aria-live="polite"
+              ></p>
             </form>
           </div>
         </div>
@@ -335,13 +331,27 @@
         </p>
         <form
           class="newsletter-form"
-          onsubmit="
-            event.preventDefault();
-            alert('Thanks for subscribing!');
-          "
+          onsubmit="return handleNewsletterInterest(event);"
         >
-          <input type="email" placeholder="Enter your email address" required />
+          <input
+            type="email"
+            id="newsletter-email"
+            placeholder="Enter your email address"
+            required
+          />
+          <label
+            style="display: block; margin-top: 0.75rem; font-size: 0.92rem"
+          >
+            <input type="checkbox" id="newsletter-consent" required /> I agree
+            to receive newsletter emails and understand I can unsubscribe at any
+            time.
+          </label>
           <button type="submit">Get Free Guide</button>
+          <p
+            id="newsletter-feedback"
+            style="margin-top: 0.75rem; font-size: 0.95rem"
+            aria-live="polite"
+          ></p>
         </form>
       </section>
     </main>
@@ -533,38 +543,69 @@
           }
         });
       })();
-    </script>
 
-    <!-- Cookie Consent Banner -->
-    <div id="cookie-consent" class="cookie-consent">
-      <div class="cookie-content">
-        <p>
-          We use cookies to enhance your experience and display personalized
-          ads. By continuing to use our site, you agree to our
-          <a href="privacy.html">Privacy Policy</a>.
-        </p>
-        <div class="cookie-buttons">
-          <button onclick="acceptCookies()" class="btn btn-small">
-            Accept All
-          </button>
-          <button onclick="declineCookies()" class="btn btn-small btn-outline">
-            Decline
-          </button>
-        </div>
-      </div>
-    </div>
+      function handleContactSubmit(event) {
+        event.preventDefault();
 
-    <script>
-      function acceptCookies() {
-        localStorage.setItem("cookieConsent", "accepted");
-        document.getElementById("cookie-consent").style.display = "none";
+        const form = document.getElementById("contact-form");
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return false;
+        }
+
+        const feedback = document.getElementById("contact-feedback");
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const subject = document.getElementById("subject").value;
+        const message = document.getElementById("message").value.trim();
+
+        const emailSubject = encodeURIComponent(
+          "Website Contact: " + (subject || "General Inquiry"),
+        );
+        const emailBody = encodeURIComponent(
+          "Name: " +
+            name +
+            "\nEmail: " +
+            email +
+            "\nTopic: " +
+            subject +
+            "\n\nMessage:\n" +
+            message,
+        );
+
+        feedback.textContent = "Opening your email app...";
+        window.location.href =
+          "mailto:support@retiringinthailand.com?subject=" +
+          emailSubject +
+          "&body=" +
+          emailBody;
+        return false;
       }
-      function declineCookies() {
-        localStorage.setItem("cookieConsent", "declined");
-        document.getElementById("cookie-consent").style.display = "none";
-      }
-      if (localStorage.getItem("cookieConsent")) {
-        document.getElementById("cookie-consent").style.display = "none";
+
+      function handleNewsletterInterest(event) {
+        event.preventDefault();
+
+        const form = event.target;
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return false;
+        }
+
+        const email = document.getElementById("newsletter-email").value.trim();
+        const feedback = document.getElementById("newsletter-feedback");
+        const subject = encodeURIComponent("Newsletter Signup Request");
+        const body = encodeURIComponent(
+          "Please subscribe this email to the Retiring in Thailand newsletter:\n" +
+            email,
+        );
+
+        feedback.textContent = "Opening your email app...";
+        window.location.href =
+          "mailto:support@retiringinthailand.com?subject=" +
+          subject +
+          "&body=" +
+          body;
+        return false;
       }
     </script>
   </body>
