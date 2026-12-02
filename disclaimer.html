@@ -11,7 +11,7 @@
     <meta http-equiv="X-Content-Type-Options" content="nosniff" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self' 'unsafe-inline'; img-src 'self' *.unsplash.com images.unsplash.com *.gstatic.com *.googleapis.com data:; font-src 'self' fonts.googleapis.com fonts.gstatic.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com;"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; img-src 'self' *.unsplash.com images.unsplash.com *.gstatic.com *.googleapis.com data: https://www.google-analytics.com https://region1.google-analytics.com; font-src 'self' fonts.googleapis.com fonts.gstatic.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://www.googletagmanager.com;"
     />
 
     <!-- Performance: DNS Prefetch -->
@@ -146,6 +146,7 @@
     </style>
 
     <link rel="stylesheet" href="styles.css" />
+    <script defer src="/analytics.js"></script>
   </head>
   <body>
     <!-- Skip to main content link for accessibility -->
