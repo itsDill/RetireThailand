@@ -4,10 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-    <meta http-equiv="X-Frame-Options" content="DENY" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self' *.googletagmanager.com www.googletagmanager.com; img-src 'self' *.unsplash.com images.unsplash.com *.gstatic.com *.googleapis.com data:; font-src 'self' fonts.googleapis.com fonts.gstatic.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com;"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline'; img-src 'self' *.unsplash.com images.unsplash.com *.gstatic.com *.googleapis.com data:; font-src 'self' fonts.googleapis.com fonts.gstatic.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com;"
     />
     <meta
       name="viewport"
@@ -25,12 +24,12 @@
     />
     <meta name="author" content="Retiring in Thailand" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <link rel="canonical" href="https://retiringinthailand.com/hub.html" />
+    <link rel="canonical" href="https://retiringthailand.com/hub.html" />
 
     <!-- Open Graph -->
     <meta property="og:site_name" content="Retiring in Thailand" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://retiringinthailand.com/hub.html" />
+    <meta property="og:url" content="https://retiringthailand.com/hub.html" />
     <meta
       property="og:title"
       content="Thailand Retirement Tools & Resources Hub"
@@ -176,7 +175,6 @@
         "publisher": { "@type": "Organization", "name": "Retiring in Thailand" }
       }
     </script>
-    <script defer src="consent-manager.js"></script>
   </head>
   <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -253,7 +251,7 @@
                   expat-friendly care.
                 </p>
                 <div class="featured-preview">
-                  <span class="preview-stat">50+ hospitals</span>
+                  <span class="preview-stat">Healthcare guide</span>
                   <span class="preview-stat">JCI accredited</span>
                   <span class="preview-stat">All regions</span>
                 </div>
@@ -281,9 +279,8 @@
                 <span class="category-tag">⛳ Sports</span>
                 <h3>Golf Course Guide</h3>
                 <p>
-                  250+ courses across Thailand with green fees from $20-80.
-                  Championship courses, stunning mountain views, and year-round
-                  play.
+                  Information about golf courses, facilities, and destinations
+                  in Thailand. Confirm current details with individual courses.
                 </p>
                 <ul class="category-highlights">
                   <li>Top courses by region</li>
@@ -359,7 +356,7 @@
                 <span class="category-tag">🏥 Healthcare</span>
                 <h3>Healthcare & Insurance Guide</h3>
                 <p>
-                  Navigate Thailand's world-class healthcare system. Insurance
+                  Read general information about healthcare in Thailand. Insurance
                   options, costs comparison, and tips for expats over 50.
                 </p>
                 <ul class="category-highlights">
@@ -487,7 +484,7 @@
               />
               <div class="location-mini-content">
                 <h4>Bangkok</h4>
-                <span>$1,500-3,000/mo</span>
+                <span>View destination information</span>
               </div>
             </a>
             <a href="locations/chiang-mai.html" class="location-mini-card">
@@ -498,7 +495,7 @@
               />
               <div class="location-mini-content">
                 <h4>Chiang Mai</h4>
-                <span>$1,000-2,000/mo</span>
+                <span>View destination information</span>
               </div>
             </a>
             <a href="locations/phuket.html" class="location-mini-card">
@@ -509,7 +506,7 @@
               />
               <div class="location-mini-content">
                 <h4>Phuket</h4>
-                <span>$1,800-3,500/mo</span>
+                <span>View destination information</span>
               </div>
             </a>
             <a href="locations/hua-hin.html" class="location-mini-card">
@@ -520,7 +517,7 @@
               />
               <div class="location-mini-content">
                 <h4>Hua Hin</h4>
-                <span>$1,300-2,200/mo</span>
+                <span>View destination information</span>
               </div>
             </a>
             <a href="locations/pattaya.html" class="location-mini-card">
@@ -531,7 +528,7 @@
               />
               <div class="location-mini-content">
                 <h4>Pattaya</h4>
-                <span>$1,500-2,500/mo</span>
+                <span>View destination information</span>
               </div>
             </a>
             <a href="locations/koh-samui.html" class="location-mini-card">
@@ -542,7 +539,7 @@
               />
               <div class="location-mini-content">
                 <h4>Koh Samui</h4>
-                <span>$2,000-3,500/mo</span>
+                <span>View destination information</span>
               </div>
             </a>
             <a href="locations/koh-sichang.html" class="location-mini-card">
@@ -553,7 +550,7 @@
               />
               <div class="location-mini-content">
                 <h4>Koh Sichang</h4>
-                <span>$800-1,200/mo</span>
+                <span>View destination information</span>
               </div>
             </a>
           </div>
@@ -568,49 +565,15 @@
         <div class="container">
           <h2>Start Planning Your Retirement</h2>
           <p>
-            Get personalized recommendations and our free retirement planning
-            guide.
+            Browse the site's guides, articles, and tools.
           </p>
           <div class="cta-buttons">
             <a href="tools/cost-calculator.html" class="btn"
               >Try Cost Calculator</a
             >
-            <a href="contact.html" class="btn btn-outline">Talk to an Expert</a>
+            <a href="contact.html" class="btn btn-outline">Contact</a>
           </div>
         </div>
-      </section>
-
-      <!-- Newsletter -->
-      <section class="newsletter" id="newsletter">
-        <h2>Get Our Free Retirement Guide</h2>
-        <p>
-          50+ pages covering visa, healthcare, cost of living, and location
-          comparisons.
-        </p>
-        <form
-          class="newsletter-form"
-          onsubmit="return handleHubNewsletterSubmit(event);"
-        >
-          <input
-            type="email"
-            id="hub-newsletter-email"
-            placeholder="Enter your email address"
-            required
-          />
-          <label
-            style="display: block; margin-top: 0.75rem; font-size: 0.92rem"
-          >
-            <input type="checkbox" id="hub-newsletter-consent" required /> I
-            agree to receive newsletter emails and understand I can unsubscribe
-            at any time.
-          </label>
-          <button type="submit">Download Free Guide</button>
-          <p
-            id="hub-newsletter-feedback"
-            style="margin-top: 0.75rem; font-size: 0.95rem"
-            aria-live="polite"
-          ></p>
-        </form>
       </section>
     </main>
 
@@ -624,21 +587,12 @@
             Retiring in <span style="color: #f4a460">Thailand</span>
           </div>
           <p style="color: #c5d0dc">
-            Retiring in Thailand provides comprehensive guides and resources for
-            expats planning retirement in Thailand. Built by a team with years
-            of on-ground experience in Thailand.
+            Articles and guides about retirement and relocation in Thailand.
           </p>
           <div class="footer-badges">
             <span
               class="footer-badge"
               style="background: rgba(255, 255, 255, 0.15); color: #ffffff"
-              >📍 Chiang Mai Based</span
-            >
-            <span
-              class="footer-badge"
-              style="background: rgba(255, 255, 255, 0.15); color: #ffffff"
-              >✓ 8 Years Experience</span
-            >
           </div>
           <div class="social-links" style="color: #ffffff">
             <a
@@ -779,34 +733,6 @@
         const isExpanded = nav.classList.toggle("active");
         btn.setAttribute("aria-expanded", isExpanded);
         btn.innerHTML = isExpanded ? "✕" : "☰";
-      }
-
-      function handleHubNewsletterSubmit(event) {
-        event.preventDefault();
-
-        const form = event.target;
-        if (!form.checkValidity()) {
-          form.reportValidity();
-          return false;
-        }
-
-        const email = document
-          .getElementById("hub-newsletter-email")
-          .value.trim();
-        const feedback = document.getElementById("hub-newsletter-feedback");
-        const subject = encodeURIComponent("Newsletter Signup Request");
-        const body = encodeURIComponent(
-          "Please subscribe this email to the Retiring in Thailand newsletter:\n" +
-            email,
-        );
-
-        feedback.textContent = "Opening your email app...";
-        window.location.href =
-          "mailto:support@retiringinthailand.com?subject=" +
-          subject +
-          "&body=" +
-          body;
-        return false;
       }
     </script>
   </body>

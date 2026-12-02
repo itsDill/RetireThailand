@@ -1457,6 +1457,11 @@ footer {
   margin-top: 0.5rem;
 }
 
+/* Hide social controls until real profile URLs are configured. */
+footer .social-links {
+  display: none;
+}
+
 .social-links a {
   display: flex;
   align-items: center;

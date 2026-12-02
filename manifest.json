@@ -1,7 +1,7 @@
 {
   "name": "Retiring in Thailand - Complete Retirement Guide",
   "short_name": "Retire Thailand",
-  "description": "The #1 guide for retiring in Thailand. Complete information on visas, cost of living, healthcare, and best retirement locations.",
+  "description": "Articles and guides about retirement and relocation in Thailand.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
@@ -12,14 +12,14 @@
   "categories": ["lifestyle", "travel", "education"],
   "icons": [
     {
-      "src": "/favicon-32x32.png",
-      "sizes": "32x32",
-      "type": "image/png"
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
     },
     {
-      "src": "/apple-touch-icon.png",
-      "sizes": "180x180",
-      "type": "image/png"
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
     }
   ]
 }

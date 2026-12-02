@@ -1,11 +1,11 @@
 # Robots.txt for Retiring in Thailand
-# https://retiringinthailand.com
+# https://retiringthailand.com
 
 User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://retiringinthailand.com/sitemap.xml
+Sitemap: https://retiringthailand.com/sitemap.xml
 
 # Allow all major search engine crawlers
 User-agent: Googlebot

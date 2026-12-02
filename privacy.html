@@ -1,564 +1,71 @@
 <!doctype html>
 <html lang="en">
-  <head><meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
-    />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-    <meta http-equiv="X-Frame-Options" content="DENY" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self' *.googletagmanager.com www.googletagmanager.com; img-src 'self' *.unsplash.com images.unsplash.com *.gstatic.com *.googleapis.com data:; font-src 'self' fonts.googleapis.com fonts.gstatic.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com;"
-    />
-
-    <!-- Performance: DNS Prefetch -->
-    <link rel="dns-prefetch" href="//fonts.googleapis.com" />
-    <link rel="dns-prefetch" href="//fonts.gstatic.com" />
-
-    <!-- Mobile App Meta -->
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Privacy Policy for Retiring in Thailand. Learn how we collect, use, and protect your personal information."
+      content="Privacy information for the Retiring in Thailand website."
     />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://retiringinthailand.com/privacy.html" />
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Privacy Policy - Retiring in Thailand" />
-    <meta
-      property="og:description"
-      content="Privacy Policy for Retiring in Thailand. Learn how we collect, use, and protect your personal information."
-    />
-    <meta property="og:site_name" content="Retiring in Thailand" />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://retiringinthailand.com/privacy.html"
-    />
-
-    <title>Privacy Policy - Retiring in Thailand</title>
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="manifest" href="/manifest.json" />
-    <meta name="theme-color" content="#1e3a5f" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://images.unsplash.com" />
-
-    <!-- Google Fonts -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Critical CSS -->
-    <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-      body {
-        font-family:
-          Inter,
-          -apple-system,
-          BlinkMacSystemFont,
-          "Segoe UI",
-          Roboto,
-          sans-serif;
-        line-height: 1.6;
-        color: #333;
-        -webkit-font-smoothing: antialiased;
-      }
-      header {
-        background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
-        color: #fff;
-        padding: 1rem 2rem;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        z-index: 1000;
-      }
-      .logo {
-        font-size: 1.8rem;
-        font-weight: 700;
-        text-decoration: none;
-        color: #fff;
-      }
-      .logo span {
-        color: #f4a460;
-      }
-      .mobile-menu-btn {
-        display: none;
-        background: 0 0;
-        border: 0;
-        color: #fff;
-        font-size: 1.5rem;
-        cursor: pointer;
-        min-width: 44px;
-        min-height: 44px;
-      }
-      nav ul {
-        display: flex;
-        list-style: none;
-        gap: 2rem;
-      }
-      nav a {
-        color: #fff;
-        text-decoration: none;
-        font-weight: 500;
-      }
-      @media (max-width: 768px) {
-        .mobile-menu-btn {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-        }
-        nav {
-          display: none;
-        }
-        nav.active {
-          display: block;
-          position: absolute;
-          top: 100%;
-          left: 0;
-          right: 0;
-          background: #1e3a5f;
-        }
-        nav ul {
-          flex-direction: column;
-          gap: 0;
-        }
-        nav a {
-          display: block;
-          padding: 1rem;
-          text-align: center;
-        }
-      }
-    </style>
-
+    <link rel="canonical" href="https://retiringthailand.com/privacy.html" />
     <link rel="stylesheet" href="styles.css" />
-    <script defer src="consent-manager.js"></script>
-</head>
+    <title>Privacy Policy | Retiring in Thailand</title>
+  </head>
   <body>
-    <!-- Skip to main content link for accessibility -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-
-    <header role="banner">
-      <a href="index.html" class="logo" aria-label="Retiring in Thailand - Home"
-        >Retiring in <span>Thailand</span></a
-      >
-      <button
-        class="mobile-menu-btn"
-        onclick="toggleMenu()"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        aria-controls="nav"
-      >
-        ☰
-      </button>
-      <nav id="nav" role="navigation" aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="why-thailand.html">Why Thailand</a></li>
-          <li><a href="locations.html">Locations</a></li>
-
-          <li><a href="hub.html">Guides & Tools</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header>
+      <a href="index.html">Retiring in Thailand</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="locations.html">Locations</a>
+        <a href="hub.html">Guides &amp; Tools</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </header>
+    <main id="main-content" class="legal-content">
+      <h1>Privacy Policy</h1>
+      <p>
+        This notice describes the current website source. Practices may differ
+        if the site or its services change.
+      </p>
 
-    <main id="main-content">
-      <section class="page-hero">
-        <div class="page-hero-content">
-          <h1>Privacy <span>Policy</span></h1>
-          <p>Last updated: February 2, 2026</p>
-        </div>
-      </section>
+      <h2>Information you choose to send</h2>
+      <p>
+        The contact form opens a pre-filled message in your email application.
+        It does not submit fields to a website form endpoint. The recipient is
+        not pre-filled; you choose the recipient and whether to send. Your email
+        application and email providers process any message you choose to send.
+      </p>
 
-      <section class="legal-content">
-        <div class="legal-container">
-          <article>
-            <h2>1. Introduction</h2>
-            <p>
-              Welcome to Retiring in Thailand ("we," "our," or "us"). We are
-              committed to protecting your personal information and your right
-              to privacy. This Privacy Policy explains how we collect, use,
-              disclose, and safeguard your information when you visit our
-              website retiringinthailand.com.
-            </p>
-            <p>
-              Please read this privacy policy carefully. If you do not agree
-              with the terms of this privacy policy, please do not access the
-              site.
-            </p>
+      <h2>Browsing and external resources</h2>
+      <p>
+        Some pages load fonts or images from third-party providers. Requests to
+        those providers may disclose technical request information, such as your
+        IP address and browser details. Review the providers' privacy
+        information for details.
+      </p>
 
-            <h2>2. Information We Collect</h2>
-            <h3>Personal Information You Provide</h3>
-            <p>
-              We collect personal information that you voluntarily provide to us
-              when you:
-            </p>
-            <ul>
-              <li>Fill out our contact form (name, email address, message)</li>
-              <li>Subscribe to our newsletter (email address)</li>
-              <li>Request a consultation</li>
-              <li>Participate in surveys or promotions</li>
-            </ul>
+      <h2>Browser storage and analytics</h2>
+      <p>
+        The current website source does not include a site-managed cookie
+        preference, analytics, or advertising integration. Third-party resources
+        may use technologies subject to their own settings.
+      </p>
 
-            <h3>Automatically Collected Information</h3>
-            <p>
-              When you visit our website, we automatically collect certain
-              information, including:
-            </p>
-            <ul>
-              <li>IP address</li>
-              <li>Browser type and version</li>
-              <li>Operating system</li>
-              <li>Referring website</li>
-              <li>Pages visited and time spent</li>
-              <li>Device information</li>
-            </ul>
-
-            <h2>3. Cookies and Tracking Technologies</h2>
-            <p>We use cookies and similar tracking technologies to:</p>
-            <ul>
-              <li>Remember your preferences</li>
-              <li>Understand how you use our website</li>
-              <li>Improve your experience</li>
-              <li>Serve relevant advertisements</li>
-            </ul>
-
-            <h3>Third-Party Cookies</h3>
-            <p>
-              We use Google AdSense to display advertisements on our website.
-              Google may use cookies to serve ads based on your prior visits to
-              our website or other websites. You can opt out of personalized
-              advertising by visiting
-              <a
-                href="https://www.google.com/settings/ads"
-                target="_blank"
-                rel="noopener"
-                >Google's Ads Settings</a
-              >.
-            </p>
-
-            <p>
-              We also use Google Analytics to analyze website traffic. Google
-              Analytics uses cookies to collect anonymous information about how
-              visitors use our site. For more information, visit
-              <a
-                href="https://policies.google.com/privacy"
-                target="_blank"
-                rel="noopener"
-                >Google's Privacy Policy</a
-              >.
-            </p>
-
-            <h2>4. How We Use Your Information</h2>
-            <p>We use the information we collect to:</p>
-            <ul>
-              <li>Respond to your inquiries and provide customer support</li>
-              <li>Send you newsletters and updates (with your consent)</li>
-              <li>Improve our website and services</li>
-              <li>Analyze usage patterns and trends</li>
-              <li>Prevent fraud and ensure security</li>
-              <li>Display relevant advertisements</li>
-              <li>Comply with legal obligations</li>
-            </ul>
-
-            <h2>5. Sharing Your Information</h2>
-            <p>We may share your information with:</p>
-            <ul>
-              <li>
-                <strong>Service Providers:</strong> Third parties who help us
-                operate our website (hosting, analytics, email services)
-              </li>
-              <li>
-                <strong>Advertising Partners:</strong> Google AdSense and other
-                advertising networks
-              </li>
-              <li>
-                <strong>Legal Requirements:</strong> When required by law or to
-                protect our rights
-              </li>
-            </ul>
-            <p>We do not sell your personal information to third parties.</p>
-
-            <h2>6. Data Security</h2>
-            <p>
-              We implement appropriate technical and organizational security
-              measures to protect your personal information. However, no method
-              of transmission over the Internet is 100% secure, and we cannot
-              guarantee absolute security.
-            </p>
-
-            <h2>7. Your Privacy Rights</h2>
-            <p>Depending on your location, you may have the right to:</p>
-            <ul>
-              <li>Access your personal information</li>
-              <li>Correct inaccurate data</li>
-              <li>Request deletion of your data</li>
-              <li>Opt out of marketing communications</li>
-              <li>Withdraw consent for data processing</li>
-            </ul>
-            <p>
-              To exercise these rights, please contact us at
-              support@retiringinthailand.com.
-            </p>
-
-            <h2>8. Third-Party Links</h2>
-            <p>
-              Our website may contain links to third-party websites. We are not
-              responsible for the privacy practices of these external sites. We
-              encourage you to read their privacy policies before providing any
-              personal information.
-            </p>
-
-            <h2>9. Children's Privacy</h2>
-            <p>
-              Our website is not intended for children under 18 years of age. We
-              do not knowingly collect personal information from children. If
-              you are a parent and believe your child has provided us with
-              personal information, please contact us.
-            </p>
-
-            <h2>10. International Data Transfers</h2>
-            <p>
-              Your information may be transferred to and processed in countries
-              other than your country of residence. These countries may have
-              different data protection laws. By using our website, you consent
-              to such transfers.
-            </p>
-
-            <h2>11. Changes to This Policy</h2>
-            <p>
-              We may update this privacy policy from time to time. We will
-              notify you of any changes by posting the new policy on this page
-              and updating the "Last updated" date. We encourage you to review
-              this policy periodically.
-            </p>
-
-            <h2>12. Legal Disclaimers</h2>
-            <p>
-              This website contains "YMYL" (Your Money or Your Life) content
-              that may impact personal financial, legal, and health decisions.
-              See our <a href="terms.html">Terms of Service</a> for full
-              disclaimers regarding visa information, healthcare guidance,
-              financial content, and medical information.
-            </p>
-            <p>
-              <strong>Before making major decisions:</strong> Consult qualified
-              professionals including immigration lawyers, financial advisors,
-              and healthcare providers.
-            </p>
-
-            <h2>13. Contact Us</h2>
-            <p>
-              If you have questions about this Privacy Policy, please contact
-              us:
-            </p>
-            <ul>
-              <li><strong>Email:</strong> support@retiringinthailand.com</li>
-              <li>
-                <strong>Website:</strong>
-                <a href="contact.html">Contact Form</a>
-              </li>
-            </ul>
-          </article>
-        </div>
-      </section>
+      <h2>Privacy requests</h2>
+      <p>
+        Use the <a href="contact.html">contact page</a> for a privacy-related
+        question. Avoid sending sensitive identity, financial, health, or
+        immigration documents.
+      </p>
     </main>
-
-    <footer
-      role="contentinfo"
-      style="background: #1e3a5f !important; color: #ffffff !important"
-    >
-      <div class="footer-content">
-        <div class="footer-section footer-brand">
-          <div class="footer-logo" style="color: #ffffff">
-            Retiring in <span style="color: #f4a460">Thailand</span>
-          </div>
-          <p style="color: #c5d0dc">
-            Retiring in Thailand provides comprehensive guides and resources for
-            expats planning retirement in Thailand. Built by a team with years
-            of on-ground experience in Thailand.
-          </p>
-          <div class="footer-badges">
-            <span
-              class="footer-badge"
-              style="background: rgba(255, 255, 255, 0.15); color: #ffffff"
-              >📍 Chiang Mai Based</span
-            >
-            <span
-              class="footer-badge"
-              style="background: rgba(255, 255, 255, 0.15); color: #ffffff"
-              >✓ 8 Years Experience</span
-            >
-          </div>
-          <div class="social-links" style="color: #ffffff">
-            <a
-              href="#"
-              rel="nofollow"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook"
-              style="background: rgba(255, 255, 255, 0.15); color: #ffffff"
-            >
-              <svg
-                width="20"
-                height="20"
-                fill="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
-                />
-              </svg>
-            </a>
-            <a
-              href="#"
-              rel="nofollow"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Twitter/X"
-              style="background: rgba(255, 255, 255, 0.15); color: #ffffff"
-            >
-              <svg
-                width="20"
-                height="20"
-                fill="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
-                />
-              </svg>
-            </a>
-            <a
-              href="#"
-              rel="nofollow"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="YouTube"
-              style="background: rgba(255, 255, 255, 0.15); color: #ffffff"
-            >
-              <svg
-                width="20"
-                height="20"
-                fill="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
-                />
-              </svg>
-            </a>
-          </div>
-        </div>
-        <div class="footer-section" style="color: #d0d8e0">
-          <h4 style="color: #ffffff">Explore</h4>
-          <ul style="color: #d0d8e0">
-            <li>
-              <a href="locations.html" style="color: #d0d8e0">All Locations</a>
-            </li>
-            <li>
-              <a href="hub.html" style="color: #d0d8e0">Guides &amp; Tools</a>
-            </li>
-            <li>
-              <a href="why-thailand.html" style="color: #d0d8e0"
-                >Why Thailand</a
-              >
-            </li>
-          </ul>
-        </div>
-        <div class="footer-section" style="color: #d0d8e0">
-          <h4 style="color: #ffffff">Resources</h4>
-          <ul style="color: #d0d8e0">
-            <li>
-              <a href="guides/healthcare-thailand.html" style="color: #d0d8e0"
-                >Healthcare Guide</a
-              >
-            </li>
-            <li>
-              <a href="guides/banking-thailand.html" style="color: #d0d8e0"
-                >Banking Guide</a
-              >
-            </li>
-            <li>
-              <a href="tools/cost-calculator.html" style="color: #d0d8e0"
-                >Cost Calculator</a
-              >
-            </li>
-            <li>
-              <a href="guides/expat-community.html" style="color: #d0d8e0"
-                >Expat Communities</a
-              >
-            </li>
-          </ul>
-        </div>
-        <div class="footer-section" style="color: #d0d8e0">
-          <h4 style="color: #ffffff">Company</h4>
-          <ul style="color: #d0d8e0">
-            <li><a href="about.html" style="color: #d0d8e0">About Us</a></li>
-            <li><a href="contact.html" style="color: #d0d8e0">Contact</a></li>
-            <li>
-              <a href="privacy.html" style="color: #d0d8e0">Privacy Policy</a>
-            </li>
-            <li>
-              <a href="terms.html" style="color: #d0d8e0">Terms of Service</a>
-            </li>
-            <li>
-              <a href="disclaimer.html" style="color: #d0d8e0">Disclaimer</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-      <div
-        class="footer-bottom"
-        style="color: #c5d0dc; border-top: 1px solid rgba(255, 255, 255, 0.2)"
-      >
-        <p style="color: #c5d0dc">
-          &copy; 2026 Retiring in Thailand. All rights reserved.
-        </p>
-        <p class="footer-disclaimer" style="color: #a0b0c0">
-          Information provided is for general guidance only. Always verify
-          current visa requirements and costs with official sources.
-        </p>
-      </div>
+    <footer>
+      <p>Articles and guides about retirement and relocation in Thailand.</p>
+      <p>
+        <a href="terms.html">Terms</a> ·
+        <a href="disclaimer.html">Disclaimer</a>
+      </p>
     </footer>
-
-    <script>
-      window.addEventListener("scroll", () => {
-        const header = document.querySelector("header");
-        if (window.scrollY > 50) {
-          header.classList.add("scrolled");
-        } else {
-          header.classList.remove("scrolled");
-        }
-      });
-
-      function toggleMenu() {
-        const nav = document.getElementById("nav");
-        const btn = document.querySelector(".mobile-menu-btn");
-        const isExpanded = nav.classList.toggle("active");
-        btn.setAttribute("aria-expanded", isExpanded);
-        btn.innerHTML = isExpanded ? "✕" : "☰";
-      }
-    </script>
   </body>
 </html>
