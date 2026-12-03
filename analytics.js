@@ -15,4 +15,9 @@
   script.async = true;
   script.src = "https://www.googletagmanager.com/gtag/js?id=" + measurementId;
   document.head.appendChild(script);
+
+  var chromeScript = document.createElement("script");
+  chromeScript.src = "/site-chrome.js";
+  chromeScript.defer = true;
+  document.head.appendChild(chromeScript);
 })();
